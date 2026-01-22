@@ -823,8 +823,8 @@ def get_case_annotation(messages: CaseMessages,
         title = f'{title} {title_state}'
 
     level = (
-        'warning' if case.result == 'failure' else
-        'failure' if case.result == 'error' else  # failure is used for test errors
+        'failure' if case.result == 'failure' else
+        'failure' if case.result == 'error' else
         'notice'
     )
 
